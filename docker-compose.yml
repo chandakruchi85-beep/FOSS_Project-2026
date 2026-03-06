@@ -1,0 +1,22 @@
+# Docker Compose configuration for SentimentAlpha
+# This file will be configured once the application structure is complete
+version: '3.8'
+
+services:
+  # Backend service will be added here
+  # frontend:
+  #   build: ./frontend
+  #   ports:
+  #     - "3000:3000"
+  # backend:
+  #   build: ./backend
+  #   ports:
+  #     - "8000:8000"
+  #   depends_on:
+  #     - db
+  # db:
+  #   image: postgres:13
+  #   environment:
+  #     POSTGRES_DB: sentimentalpha
+  #     POSTGRES_USER: user
+  #     POSTGRES_PASSWORD: password
